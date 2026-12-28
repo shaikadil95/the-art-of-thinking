@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Art of Thinking"
+  short_description: "Choose reasoning frameworks for difficult decisions"
+  default_prompt: "Use $the-art-of-thinking to evaluate this decision, challenge my assumptions, and tell me what would change your recommendation."
